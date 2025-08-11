@@ -1,0 +1,854 @@
+[
+  {
+    "category_id": "cat_01",
+    "category_name": "Daily Life & Chores",
+    "subcategories": [
+      {
+        "subcategory_name": "Eating & Drinking",
+        "descriptions": [
+          "A person is eating a meal.",
+          "A person is having food at a table.",
+          "A person is dining.",
+          "A person is consuming a snack.",
+          "A person is drinking water from a glass.",
+          "A person is sipping a beverage from a cup.",
+          "A person is drinking shots.",
+          "A person is eating a burger.",
+          "A person is eating cake.",
+          "A person is eating carrots.",
+          "A person is eating chips.",
+          "A person is eating doughnuts.",
+          "A person is eating a hotdog.",
+          "A person is eating ice cream.",
+          "A person is eating nachos.",
+          "A person is eating spaghetti.",
+          "A person is eating watermelon.",
+          "A person is tasting beer.",
+          "A person is tasting food.",
+          "A person is tasting wine.",
+          "A person is sucking a lolly."
+        ]
+      },
+      {
+        "subcategory_name": "Food Preparation",
+        "descriptions": [
+          "A person is cooking in a kitchen.",
+          "A person is cooking chicken.",
+          "A person is cooking an egg.",
+          "A person is cooking on a campfire.",
+          "A person is cooking sausages.",
+          "A person is cooking scallops.",
+          "A person is barbequing.",
+          "A person is baking cookies.",
+          "A person is blending fruit.",
+          "A person is breading or breadcrumbing.",
+          "A person is chopping meat.",
+          "A person is chopping wood.",
+          "A person is cutting an apple.",
+          "A person is cutting a cake.",
+          "A person is cutting an orange.",
+          "A person is cutting a pineapple.",
+          "A person is cutting a watermelon.",
+          "A person is filleting fish.",
+          "A person is flipping a pancake.",
+          "A person is frying vegetables.",
+          "A person is grinding meat.",
+          "A person is making a cake.",
+          "A person is making a sandwich.",
+          "A person is making cheese.",
+          "A person is making pizza.",
+          "A person is making sushi.",
+          "A person is making tea.",
+          "A person is poaching eggs.",
+          "A person is peeling apples.",
+          "A person is peeling a banana.",
+          "A person is peeling potatoes.",
+          "A person is preparing salad.",
+          "A person is pulling an espresso shot.",
+          "A person is rolling pastry.",
+          "A person is scrambling eggs.",
+          "A person is separating eggs.",
+          "A person is shaping bread dough.",
+          "A person is slicing an onion.",
+          "A person is seasoning food.",
+          "A person is squeezing an orange.",
+          "A person is tossing salad."
+        ]
+      },
+      {
+        "subcategory_name": "Personal Care & Grooming",
+        "descriptions": [
+          "A person is washing their face.",
+          "A person is brushing their teeth.",
+          "A person is washing their hands.",
+          "A person is adjusting their glasses.",
+          "A person is applying cream.",
+          "A person is blowdrying their hair.",
+          "A person is braiding their hair.",
+          "A person is brushing their hair.",
+          "A person is combing their hair.",
+          "A person is curling eyelashes.",
+          "A person is curling their hair.",
+          "A person is cutting their nails.",
+          "A person is dyeing their eyebrows.",
+          "A person is dyeing their hair.",
+          "A person is filling their eyebrows.",
+          "A person is fixing their hair.",
+          "A person is getting a haircut.",
+          "A person is ironing their hair.",
+          "A person is putting in contact lenses.",
+          "A person is putting on eyeliner.",
+          "A person is putting on foundation.",
+          "A person is putting on lipstick.",
+          "A person is putting on mascara.",
+          "A person is putting on a sari.",
+          "A person is putting on shoes.",
+          "A person is shaving their head.",
+          "A person is shaving their legs.",
+          "A person is trimming or shaving their beard.",
+          "A person is tying a bow tie.",
+          "A person is tying a necktie.",
+          "A person is tying shoe laces.",
+          "A person is waxing their armpits.",
+          "A person is waxing their back.",
+          "A person is waxing their chest.",
+          "A person is waxing their eyebrows.",
+          "A person is waxing their legs.",
+          "A person is washing their feet.",
+          "A person is washing their hair."
+        ]
+      },
+      {
+        "subcategory_name": "Household & Cleaning",
+        "descriptions": [
+          "A person is tidying up a room.",
+          "A person is arranging items.",
+          "A person is brushing the floor.",
+          "A person is cleaning the floor.",
+          "A person is cleaning gutters.",
+          "A person is cleaning a pool.",
+          "A person is cleaning shoes.",
+          "A person is cleaning a toilet.",
+          "A person is cleaning windows.",
+          "A person is doing laundry.",
+          "A person is folding clothes.",
+          "A person is folding napkins.",
+          "A person is hand washing clothes.",
+          "A person is ironing.",
+          "A person is making the bed.",
+          "A person is mopping the floor.",
+          "A person is polishing furniture.",
+          "A person is setting the table.",
+          "A person is sweeping the floor.",
+          "A person is vacuuming a car.",
+          "A person is vacuuming the floor.",
+          "A person is washing dishes.",
+          "A person is watering plants."
+        ]
+      },
+      {
+        "subcategory_name": "Resting & Waking",
+        "descriptions": [
+          "A person is resting on a sofa or chair.",
+          "A person is lying down to rest.",
+          "A person is sleeping.",
+          "A person is waking up.",
+          "A person is yawning.",
+          "A person is baby waking up."
+        ]
+      },
+      {
+        "subcategory_name": "Object Interaction",
+        "descriptions": [
+          "A person is opening a bottle.",
+          "A person is opening a door.",
+          "A person is closing a door.",
+          "A person is opening a present.",
+          "A person is opening a refrigerator.",
+          "A person is opening a wine bottle.",
+          "A person is uncorking champagne.",          
+          "A person is carrying an object.",
+          "A person is moving furniture.",
+          "A person is packing.",
+          "A person is picking up an item.",
+          "A person is pushing a cart.",
+          "A person is pushing a wheelbarrow.",
+          "A person is shredding paper.",
+          "A person is wrapping a present.",
+          "A person is unboxing."
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": "cat_02",
+    "category_name": "Social & Communication",
+    "subcategories": [
+      {
+        "subcategory_name": "Conversation & Interaction",
+        "descriptions": [
+          "A person is having a conversation.",
+          "A person is talking to someone.",
+          "A person is answering questions.",
+          "A person is arguing.",
+          "A person is attending a conference.",
+          "A person is celebrating.",
+          "A person is being excited.",
+          "A person is giving or receiving an award.",
+          "A person is greeting another person.",
+          "A person is gossiping.",
+          "A person is huddling.",
+          "A person is interacting with a child.",
+          "A person is playing with a child.",
+          "A person is interacting with other people.",
+          "A person is introducing someone.",
+          "A person is at a marriage proposal.",
+          "A person is testifying."
+        ]
+      },
+      {
+        "subcategory_name": "Communication & Gestures",
+        "descriptions": [
+          "A person is talking on a cell phone.",
+          "A person is making a phone call.",
+          "A person is applauding.",
+          "A person is clapping.",
+          "A person is coughing.",
+          "A person is crossing their eyes.",
+          "A person is crying.",
+          "A person is facepalming.",
+          "A person is finger snapping.",
+          "A person is high fiving.",
+          "A person is hugging someone.",
+          "A person is hugging a baby.",
+          "A person is kissing.",
+          "A person is laughing.",
+          "A person is raising their eyebrows.",
+          "A person is rolling their eyes.",
+          "A person is saluting.",
+          "A person is shaking hands.",
+          "A person is shaking their head.",
+          "A person is shouting.",
+          "A person is sticking their tongue out.",
+          "A person is waving their hand.",
+          "A person is winking.",
+          "A person is pumping their fist.",
+          "A person is headbutting.",
+          "A person is photobombing.",
+          "A person is poking their bellybutton.",
+          "A person is sign language interpreting.",
+          "A person is using a megaphone."
+        ]
+      },
+      {
+        "subcategory_name": "Reading, Writing & Watching",
+        "descriptions": [
+          "A person is reading a book.",
+          "A person is reading a newspaper.",
+          "A person is looking at a phone.",
+          "A person is texting.",
+          "A person is writing.",
+          "A person is watching television."
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": "cat_03",
+    "category_name": "Hobbies, Arts & Crafts",
+    "subcategories": [
+      {
+        "subcategory_name": "Music & Performance",
+        "descriptions": [
+          "A person is acting in a play.",
+          "A person is beatboxing.",
+          "A person is playing an accordion.",
+          "A person is playing bagpipes.",
+          "A person is playing a bass guitar.",
+          "A person is playing a cello.",
+          "A person is playing a clarinet.",
+          "A person is playing cymbals.",
+          "A person is playing a didgeridoo.",
+          "A person is playing drums.",
+          "A person is playing a flute.",
+          "A person is playing a gong.",
+          "A person is playing a guitar.",
+          "A person is playing a harmonica.",
+          "A person is playing a harp.",
+          "A person is playing a keyboard.",
+          "A person is playing a lute.",
+          "A person is playing a nose flute.",
+          "A person is playing an oboe.",
+          "A person is playing an ocarina.",
+          "A person is playing an organ.",
+          "A person is playing pan pipes.",
+          "A person is playing a piano.",
+          "A person is playing a piccolo.",
+          "A person is playing a recorder.",
+          "A person is playing a saxophone.",
+          "A person is playing a trombone.",
+          "A person is playing a trumpet.",
+          "A person is playing a ukulele.",
+          "A person is playing a violin.",
+          "A person is playing a xylophone.",
+          "A person is singing.",
+          "A person is gospel singing in church.",
+          "A person is beatboxing.",
+          "A person is air drumming.",
+          "A person is drumming their fingers.",
+          "A person is karaoke singing.",
+          "A person is recording music.",
+          "A person is tapping a guitar.",
+          "A person is busking.",
+          "A person is using puppets.",
+          "A person is whistling."
+        ]
+      },
+      {
+        "subcategory_name": "Dancing",
+        "descriptions": [
+          "A person is belly dancing.",
+          "A person is breakdancing.",
+          "A person is country line dancing.",
+          "A person is cumbia dancing.",
+          "A person is dancing ballet.",
+          "A person is dancing charleston.",
+          "A person is dancing gangnam style.",
+          "A person is dancing macarena.",
+          "A person is jumpstyle dancing.",
+          "A person is krumping.",
+          "A person is mosh pit dancing.",
+          "A person is robot dancing.",
+          "A person is salsa dancing.",
+          "A person is swing dancing.",
+          "A person is tango dancing.",
+          "A person is tap dancing.",
+          "A person is zumba dancing.",
+          "A person is square dancing.",
+          "A person is silent disco dancing."
+        ]
+      },
+      {
+        "subcategory_name": "Arts & Crafts",
+        "descriptions": [
+          "A person is arranging flowers.",
+          "A person is bookbinding.",
+          "A person is brush painting.",
+          "A person is calligraphy writing.",
+          "A person is carving ice.",
+          "A person is carving marble.",
+          "A person is carving a pumpkin.",
+          "A person is carving wood with a knife.",
+          "A person is clay pottery making.",
+          "A person is coloring in.",
+          "A person is crocheting.",
+          "A person is decoupage making.",
+          "A person is drawing.",
+          "A person is embroidering.",
+          "A person is flint knapping.",
+          "A person is fly tying.",
+          "A person is folding paper.",
+          "A person is making balloon shapes.",
+          "A person is making jewelry.",
+          "A person is making latte art.",
+          "A person is making paper aeroplanes.",
+          "A person is making slime.",
+          "A person is needle felting.",
+          "A person is planing wood.",
+          "A person is scrapbooking.",
+          "A person is sewing.",
+          "A person is spray painting.",
+          "A person is tie dying.",
+          "A person is weaving a basket.",
+          "A person is weaving fabric.",
+          "A person is wood burning (art).",
+          "A person is yarn spinning."
+        ]
+      },
+       {
+        "subcategory_name": "Games & Puzzles",
+        "descriptions": [
+          "A person is doing a jigsaw puzzle.",
+          "A person is doing sudoku.",
+          "A person is playing beer pong.",
+          "A person is playing billiards.",
+          "A person is playing blackjack.",
+          "A person is playing cards.",
+          "A person is playing checkers.",
+          "A person is playing chess.",
+          "A person is playing controller.",
+          "A person is playing darts.",
+          "A person is playing dominoes.",
+          "A person is playing hand clapping games.",
+          "A person is playing mahjong.",
+          "A person is playing marbles.",
+          "A person is playing monopoly.",
+          "A person is playing pinball.",
+          "A person is playing poker.",
+          "A person is playing a rubiks cube.",
+          "A person is playing scrabble."
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": "cat_04",
+    "category_name": "Sports",
+    "subcategories": [
+      {
+        "subcategory_name": "Ball Sports",
+        "descriptions": [
+          "A person is catching or throwing a baseball.",
+          "A person is hitting a baseball.",
+          "A person is swinging a baseball bat.",
+          "A person is playing American football.",
+          "A person is passing an American football (in game).",
+          "A person is passing an American football (not in game).",
+          "A person is kicking a field goal.",
+          "A person is tackling.",
+          "A person is playing basketball.",
+          "A person is dribbling a basketball.",
+          "A person is dunking a basketball.",
+          "A person is shooting a basketball.",
+          "A person is playing cricket.",
+          "A person is dodgeballing.",
+          "A person is playing field hockey.",
+          "A person is playing ice hockey.",
+          "A person is playing road hockey.",
+          "A person is playing kickball.",
+          "A person is playing ping pong.",
+          "A person is playing polo.",
+          "A person is playing rounders.",
+          "A person is playing soccer.",
+          "A person is juggling a soccer ball.",
+          "A person is kicking a soccer ball.",
+          "A person is passing a soccer ball.",
+          "A person is shooting a goal (soccer).",
+           "A person is playing squash or racquetball.",
+          "A person is playing tennis.",
+          "A person is playing volleyball.",
+          "A person is playing netball."
+        ]
+      },
+      {
+        "subcategory_name": "Water Sports",
+        "descriptions": [
+          "A person is bodysurfing.",
+          "A person is canoeing or kayaking.",
+          "A person is diving off a cliff.",
+          "A person is helmet diving.",
+          "A person is jetskiing.",
+          "A person is kitesurfing.",
+          "A person is parasailing.",
+          "A person is rowing a boat.",
+          "A person is sailing.",
+          "A person is scuba diving.",
+          "A person is snorkeling.",
+          "A person is springboard diving.",
+          "A person is surfing water.",
+          "A person is swimming backstroke.",
+          "A person is swimming breast stroke.",
+          "A person is swimming butterfly stroke.",
+          "A person is swimming front crawl.",
+          "A person is water skiing.",
+          "A person is water sliding.",
+          "A person is windsurfing."
+        ]
+      },
+      {
+        "subcategory_name": "Winter Sports",
+        "descriptions": [
+          "A person is bobsledding.",
+          "A person is curling (sport).",
+          "A person is ice climbing.",
+          "A person is ice skating.",
+          "A person is ice swimming.",
+          "A person is luge.",
+          "A person is ski ballet.",
+          "A person is ski jumping.",
+          "A person is skiing crosscountry.",
+          "A person is skiing mono.",
+          "A person is skiing slalom.",
+          "A person is sled dog racing.",
+          "A person is snowboarding.",
+          "A person is snowkiting.",
+          "A person is snowmobiling.",
+          "A person is tobogganing."
+        ]
+      },
+      {
+        "subcategory_name": "Combat & Martial Arts",
+        "descriptions": [
+          "A person is doing capoeira.",
+          "A person is doing tai chi.",
+          "A person is arm wrestling.",
+          "A person is fencing (sport).",
+          "A person is doing a high kick.",
+          "A person is doing a side kick.",
+          "A person is punching a person (boxing).",
+          "A person is punching a bag.",
+          "A person is sword fighting.",
+          "A person is wrestling."
+        ]
+      },
+      {
+        "subcategory_name": "Gymnastics & Acrobatics",
+        "descriptions": [
+          "A person is doing a backflip.",
+          "A person is doing a cartwheel.",
+          "A person is contorting.",
+          "A person is gymnastics tumbling.",
+          "A person is doing a head stand.",
+          "A person is pirouetting.",
+          "A person is pole vaulting.",
+          "A person is doing a somersault.",
+          "A person is standing on their hands.",
+          "A person is doing a trapeze."
+        ]
+      },
+      {
+        "subcategory_name": "Track & Field",
+        "descriptions": [
+          "A person is doing a high jump.",
+          "A person is doing a long jump.",
+          "A person is doing a triple jump.",
+          "A person is doing the hammer throw.",
+          "A person is doing the javelin throw.",
+          "A person is doing the shot put.",
+          "A person is throwing a discus."
+        ]
+      },
+      {
+        "subcategory_name": "Extreme Sports",
+        "descriptions": [
+          "A person is abseiling.",
+          "A person is base jumping.",
+          "A person is bungee jumping.",
+          "A person is parkouring.",
+          "A person is rock climbing.",
+          "A person is skateboarding.",
+          "A person is skydiving.",
+          "A person is slacklining.",
+          "A person is tightrope walking."
+        ]
+      },
+       {
+        "subcategory_name": "Other Sports & Competitions",
+        "descriptions": [
+          "A person is doing archery.",
+          "A person is bowling.",
+          "A person is cheering.",
+          "A person is disc golfing.",
+          "A person is golf chipping.",
+          "A person is golf driving.",
+          "A person is golf putting.",
+          "A person is hurling (sport).",
+          "A person is lawn mower racing.",
+          "A person is steer roping.",
+          "A person is throwing an axe."
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": "cat_05",
+    "category_name": "Fitness & Exercise",
+    "subcategories": [
+      {
+        "subcategory_name": "General Exercise",
+        "descriptions": [
+          "A person is doing aerobics.",
+          "A person is exercising their arm.",
+          "A person is exercising with an exercise ball.",
+          "A person is doing jumping jacks.",
+          "A person is jogging.",
+          "A person is doing lunges.",
+          "A person is a mountain climber (exercise).",
+          "A person is doing pull ups.",
+          "A person is doing push ups.",
+          "A person is running on a treadmill.",
+          "A person is doing situps.",
+          "A person is doing squats.",
+          "A person is skipping rope.",
+          "A person is battle rope training.",
+          "A person is stretching their arm.",
+          "A person is stretching their leg."
+        ]
+      },
+       {
+        "subcategory_name": "Weight Lifting",
+        "descriptions": [
+           "A person is bench pressing.",
+           "A person is doing clean and jerk.",
+           "A person is deadlifting.",
+           "A person is doing front raises.",
+           "A person is doing a snatch weight lift.",
+           "A person is doing a rope pushdown."
+        ]
+      },
+       {
+        "subcategory_name": "Mind & Body",
+        "descriptions": [
+          "A person is doing yoga.",
+          "A person is doing tai chi."
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": "cat_06",
+    "category_name": "Outdoor & Recreational Activities",
+    "subcategories": [
+      {
+        "subcategory_name": "Land Activities",
+        "descriptions": [
+          "A person is biking.",
+          "A person is biking through snow.",
+          "A person is riding a camel.",
+          "A person is riding an elephant.",
+          "A person is riding or walking with a horse.",
+          "A person is riding a scooter.",
+          "A person is riding a unicycle.",
+          "A person is geocaching.",
+          "A person is hiking.",
+          "A person is hopscotching.",
+          "A person is longboarding.",
+          "A person is mushroom foraging.",
+          "A person is roller skating.",
+          "A person is walking on stilts.",
+          "A person is walking the dog.",
+          "A person is playing with a dog."
+        ]
+      },
+      {
+        "subcategory_name": "Flying & Air",
+        "descriptions": [
+          "A person is flying a kite.",
+          "A person is letting go of a balloon.",
+          "A person is paragliding."
+        ]
+      },
+      {
+        "subcategory_name": "Water Activities",
+        "descriptions": [
+          "A person is casting a fishing line.",
+          "A person is catching fish.",
+          "A person is clam digging.",
+          "A person is crossing a river.",
+          "A person is ice fishing.",
+          "A person is swimming with dolphins.",
+          "A person is swimming with sharks.",
+          "A person is wading through mud.",
+          "A person is wading through water."
+        ]
+      },
+      {
+        "subcategory_name": "Camping & Nature",
+        "descriptions": [
+          "A person is building a sandcastle.",
+          "A person is climbing a tree.",
+          "A person is lighting a fire.",
+          "A person is roasting marshmallows.",
+          "A person is planting trees.",
+          "A person is visiting the zoo."
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": "cat_07",
+    "category_name": "Work, Tools & Manual Labor",
+    "subcategories": [
+      {
+        "subcategory_name": "Construction & Repair",
+        "descriptions": [
+          "A person is assembling a bicycle.",
+          "A person is assembling a computer.",
+          "A person is building a cabinet.",
+          "A person is building a lego.",
+          "A person is building a shed.",
+          "A person is bulldozing.",
+          "A person is chiseling stone.",
+          "A person is chiseling wood.",
+          "A person is fixing a bicycle.",
+          "A person is installing a carpet.",
+          "A person is laying bricks.",
+          "A person is laying concrete.",
+          "A person is laying decking.",
+          "A person is laying stone.",
+          "A person is laying tiles.",
+          "A person is plastering.",
+          "A person is putting wallpaper on a wall.",
+          "A person is repairing a puncture.",
+          "A person is sawing wood.",
+          "A person is sanding the floor.",
+          "A person is sanding wood.",
+          "A person is treating wood.",
+          "A person is welding."
+        ]
+      },
+      {
+        "subcategory_name": "Using Tools",
+        "descriptions": [
+          "A person is using a circular saw.",
+          "A person is using a power drill.",
+          "A person is using a sledge hammer.",
+          "A person is using a wrench.",
+          "A person is using a paint roller.",
+          "A person is sharpening knives.",
+          "A person is sharpening a pencil.",
+          "A person is using a microscope."
+        ]
+      },
+      {
+        "subcategory_name": "Professional Activities",
+        "descriptions": [
+          "A person is archaeological excavating.",
+          "A person is auctioning.",
+          "A person is bartending.",
+          "A person is bee keeping.",
+          "A person is delivering mail.",
+          "A person is directing traffic.",
+          "A person is driving a car.",
+          "A person is driving a tractor.",
+          "A person is extinguishing a fire.",
+          "A person is herding cattle.",
+          "A person is news anchoring.",
+          "A person is presenting a weather forecast.",
+          "A person is surveying."
+        ]
+      },
+      {
+        "subcategory_name": "Farming & Animal Husbandry",
+        "descriptions": [
+          "A person is feeding birds.",
+          "A person is feeding fish.",
+          "A person is feeding goats.",
+          "A person is grooming a cat.",
+          "A person is grooming a dog.",
+          "A person is grooming a horse.",
+          "A person is milking a cow.",
+          "A person is milking a goat.",
+          "A person is shearing sheep.",
+          "A person is trimming shrubs.",
+          "A person is trimming trees."
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": "cat_08",
+    "category_name": "Health & Safety",
+    "subcategories": [
+      {
+        "subcategory_name": "Medical & Health Actions",
+        "descriptions": [
+          "A person is taking medicine.",
+          "A person is swallowing a pill with water.",
+          "A person is using an inhaler.",
+          "A person is bandaging.",
+          "A person is getting a piercing.",
+          "A person is getting a tattoo.",
+          "A person is massaging their back.",
+          "A person is massaging their feet.",
+          "A person is massaging their legs.",
+          "A person is massaging their neck.",
+          "A person is massaging a person's head."
+        ]
+      },
+      {
+        "subcategory_name": "Safety Incidents",
+        "descriptions": [
+          "A person is falling down.",
+          "A person is stumbling.",
+          "A person is tripping over an object.",
+          "A person is capsizing a boat.",
+          "A person is falling off a bike.",
+          "A person is falling off a chair.",
+          "A person is faceplanting.",
+          "A person is dropping an object."
+        ]
+      },
+      {
+        "subcategory_name": "Unhealthy Habits",
+        "descriptions": [
+          "A person is smoking.",
+          "A person is smoking a hookah.",
+          "A person is smoking a pipe."
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": "cat_09",
+    "category_name": "Miscellaneous & Specific Actions",
+    "subcategories": [
+      {
+        "subcategory_name": "Child & Pet Actions",
+        "descriptions": [
+          "A person is playing with toys.",
+          "A person is blowing bubble gum.",
+          "A person is building a snowman.",
+          "A person is crawling (baby).",
+          "A person is egg hunting.",
+          "A person is playing with trains.",
+          "A person is pillow fighting.",
+          "A person is petting an animal.",
+          "A person is petting a cat.",
+          "A person is bathing a dog.",
+          "A person is training a dog."
+        ]
+      },
+      {
+        "subcategory_name": "Body Noises & Reflexes",
+        "descriptions": [
+           "A person is blowing their nose.",
+           "A person is burping.",
+           "A person is cracking their back.",
+           "A person is cracking their knuckles.",
+           "A person is cracking their neck.",
+           "A person is drooling.",
+           "A person is sneezing.",
+           "A person is gargling."
+        ]
+      },
+      {
+        "subcategory_name": "Unique or Abstract Actions",
+        "descriptions": [
+          "A person is being in zero gravity.",
+          "A person is breathing fire.",
+          "A person is contact juggling.",
+          "A person is historical reenacting.",
+          "A person is moon walking.",
+          "A person is pretending to be a statue.",
+          "A person is sword swallowing."
+        ]
+      },
+      {
+        "subcategory_name": "Other Actions",
+        "descriptions": [
+          "A person is waiting in a line.",
+          "A person is walking with crutches.",
+          "A person is pushing a wheelchair.",
+          "A person is using an ATM.",
+          "A person is decorating a Christmas tree.",
+          "A person is dumpster diving.",
+          "A person is jaywalking.",
+          "A person is lock picking.",
+          "A person is metal detecting.",
+          "A person is tossing a coin.",
+          "A person is tagging graffiti.",
+          "A person is pushing a car.",
+          "A person is shooting off fireworks.",
+          "A person is breaking glass.",
+          "A person is smashing something.",
+          "A person is blowing out candles.",
+          "A person is throwing a tantrum.",
+          "A person is standing still.",
+          "A person is showing no obvious behavior.",
+          "A person is walking around a room."
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,215 @@
+[
+  {
+    "category_id": "cat_01",
+    "category_name": "Daily Activities & Chores",
+    "subcategories": [
+      {
+        "subcategory_name": "Eating and Drinking (吃东西)",
+        "descriptions": [
+          "A person is eating a meal.",
+          "A person is having food at a table.",
+          "A person is consuming a snack.",
+          "A person is drinking water from a glass.",
+          "A person is sipping a beverage from a cup.",
+          "A person is hydrating."
+        ]
+      },
+      {
+        "subcategory_name": "Moving and Resting (移动和休息)",
+        "descriptions": [
+          "A person is walking around a room.",
+          "A person is moving from one place to another indoors.",
+          "A person is pacing back and forth.",
+          "A person is resting on a sofa or chair.",
+          "A person is lying down on a bed to rest.",
+          "A person is taking a short break."
+        ]
+      },
+      {
+        "subcategory_name": "Personal Hygiene  (个人卫生)",
+        "descriptions": [
+          "A person is washing their face.",
+          "A person is brushing their teeth.",
+          "A person is washing their hands at a sink.",
+          "A person is performing personal grooming."
+        ]
+      },
+      {
+        "subcategory_name": "Household Chores (家务活)",
+        "descriptions": [
+          "A person is cooking a meal in the kitchen.",
+          "A person is preparing food on a counter.",
+          "A person is chopping vegetables.",
+          "A person is organizing items on a shelf.",
+          "A person is tidying up a room.",
+          "A person is putting things in order.",
+          "A person is cleaning the floor.",
+          "A person is wiping a surface with a cloth.",
+          "A person is doing housework."
+        ]
+      },
+      {
+        "subcategory_name": "Manual Operations (手动操作)",
+        "descriptions": [
+          "A person is performing a manual task.",
+          "A person is assembling an object by hand.",
+          "A person is manipulating an item with their hands.",
+          "A person is operating a device manually."
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": "cat_02",
+    "category_name": "Leisure, Tools, and Object Interaction",
+    "subcategories": [
+      {
+        "subcategory_name": "Reading and Writing (阅读和写作)",
+        "descriptions": [
+          "A person is reading a book or magazine.",
+          "A person is looking at a document.",
+          "A person is writing on a piece of paper.",
+          "A person is taking notes with a pen."
+        ]
+      },
+      {
+        "subcategory_name": "Entertainment and Games (娱乐和游戏)",
+        "descriptions": [
+          "A person is watching television.",
+          "A person is looking at a screen.",
+          "A person is playing a board game.",
+          "A person is playing cards with others.",
+          "A person is solving a puzzle."
+        ]
+      },
+      {
+        "subcategory_name": "Using Electronics & Tools (使用电子产品和工具)",
+        "descriptions": [
+          "A person is using a smartphone.",
+          "A person is typing on a laptop computer.",
+          "A person is interacting with a tablet.",
+          "A person is using a generic tool like a hammer or screwdriver.",
+          "A person is making repairs with a tool."
+        ]
+      },
+      {
+        "subcategory_name": "Interacting with Objects (与物体互动)",
+        "descriptions": [
+          "A person is carrying a box.",
+          "A person is holding an object in their hands.",
+          "A person is moving an item from one location to another.",
+          "A person is picking up an object from the floor."
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": "cat_03",
+    "category_name": "Social and Interactive Activities ",
+    "subcategories": [
+      {
+        "subcategory_name": "Communication (交流)",
+        "descriptions": [
+          "A person is talking on the phone.",
+          "A person is making a phone call.",
+          "A person is having a conversation with someone.",
+          "A person is talking to another person face-to-face.",
+          "A person is engaged in a discussion."
+        ]
+      },
+      {
+        "subcategory_name": "Social Interaction (社交互动)",
+        "descriptions": [
+          "A person is interacting with other people.",
+          "A person is socializing in a group.",
+          "A person is greeting another person.",
+          "A person is shaking hands."
+        ]
+      },
+      {
+        "subcategory_name": "Family and Pet Interaction (家庭和宠物互动)",
+        "descriptions": [
+          "A person is interacting with a child.",
+          "A person is playing with a child.",
+          "A person is petting an animal.",
+          "A person is playing with a pet like a dog or cat.",
+          "A person (specifically, a child) is playing with toys."
+        ]
+      },
+      {
+        "subcategory_name": "Idle or Neutral State (闲置或中立状态)",
+        "descriptions": [
+          "A person is standing still.",
+          "A person is sitting idly without any specific action.",
+          "A person is showing no obvious behavior.",
+          "A person is waiting or pausing."
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": "cat_04",
+    "category_name": "Physical and Outdoor Activities",
+    "subcategories": [
+      {
+        "subcategory_name": "Exercise and Relaxation (锻炼和放松)",
+        "descriptions": [
+          "A person is exercising indoors.",
+          "A person is working out at home.",
+          "A person is doing yoga or pilates on a mat.",
+          "A person is stretching their arms and legs.",
+          "A person is performing relaxation exercises."
+        ]
+      },
+      {
+        "subcategory_name": "Outdoor Activities (户外活动)",
+        "descriptions": [
+          "A person is engaging in an outdoor activity.",
+          "A person is walking or jogging outside.",
+          "A person is gardening in a yard.",
+          "A person is standing or sitting in a park."
+        ]
+      },
+      {
+        "subcategory_name": "Using Transportation  (使用交通工具)",
+        "descriptions": [
+          "A person is driving a car.",
+          "A person is riding a bicycle.",
+          "A person is getting into or out of a vehicle.",
+          "A person is waiting for a bus or train."
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": "cat_05",
+    "category_name": "Health and Safety Incidents",
+    "subcategories": [
+      {
+        "subcategory_name": "Health-related Actions (健康相关动作)",
+        "descriptions": [
+          "A person is taking medicine.",
+          "A person is swallowing a pill with water.",
+          "A person is using an inhaler or nasal spray."
+        ]
+      },
+      {
+        "subcategory_name": "Safety Incidents (安全事故)",
+        "descriptions": [
+          "A person is falling down.",
+          "A person is losing their balance and stumbling.",
+          "A person has tripped over an object.",
+          "A person is lying on the floor after a fall."
+        ]
+      },
+      {
+        "subcategory_name": "Other Specific Actions (其他特定动作)",
+        "descriptions": [
+          "A person is smoking a cigarette.",
+          "A person is lighting something.",
+          "A person is using an e-cigarette or vape."
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,861 @@
+2025-08-06T22:36:29 | INFO | vindlu : Logging to: /root/InternVideo/InternVideo2/multi_modality/scripts/evaluation/clip/zero_shot/S14/zs_hmdb51/train.log
+2025-08-06T22:36:29 | INFO | utils.config_utils : config: {
+  available_corpus: {
+      cc3m: {
+          anno_path: your_path
+          data_root: 
+          media_type: image }
+      cc12m: {
+          anno_path: your_path
+          data_root: 
+          media_type: image }
+      sbu: {
+          anno_path: your_path
+          data_root: 
+          media_type: image }
+      vg: {
+          anno_path: your_path
+          data_root: 
+          media_type: image
+          jump_filter: True }
+      coco: {
+          anno_path: your_path
+          data_root: 
+          media_type: image
+          jump_filter: True }
+      laion_2b: {
+          anno_path: your_path
+          data_root: 
+          media_type: image
+          jump_filter: True }
+      laion_coco: {
+          anno_path: your_path
+          data_root: 
+          media_type: image
+          jump_filter: True }
+      laion_pop: {
+          anno_path: your_path
+          data_root: 
+          media_type: image
+          jump_filter: True }
+      webvid_fuse_10m: {
+          anno_path: your_path
+          data_root: 
+          media_type: video
+          jump_filter: True }
+      internvid_v1: {
+          anno_path: your_path
+          data_root: 
+          media_type: video
+          jump_filter: True }
+      internvid_v2_avs_private: {
+          anno_path: your_path
+          data_root: 
+          media_type: audio_video
+          read_clip_from_video: False
+          read_audio_from_video: True
+          zero_audio_padding_for_video: True
+          caption_augmentation: {
+              caption_sample_type: avs_all }
+          jump_filter: True }
+      webvid: {
+          anno_path: your_path
+          data_root: 
+          media_type: video }
+      webvid_10m: {
+          anno_path: your_path
+          data_root: 
+          media_type: video }
+      wavcaps_400k: {
+          anno_path: your_path
+          data_root: 
+          media_type: audio }
+      cc3m_debug: {
+          anno_path: your_path
+          data_root: 
+          media_type: image }
+      webvid_debug: {
+          anno_path: your_path
+          data_root: 
+          media_type: video }
+      pretrain_example_data_1B: [{'anno_path': 'your_path', 'data_root': '', 'media_type': 'image'}, {'anno_path': 'your_path', 'data_root': '', 'media_type': 'video'}]
+      pretrain_example_data_6B: [{'anno_path': 'your_path', 'data_root': '', 'media_type': 'image'}, {'anno_path': 'your_path', 'data_root': '', 'media_type': 'video'}, {'anno_path': 'your_path', 'data_root': '', 'media_type': 'audio_video', 'read_clip_from_video': False, 'read_audio_from_video': True, 'zero_audio_padding_for_video': True, 'caption_augmentation': {'caption_sample_type': 'avs_all'}, 'jump_filter': True}]
+      data_25m: [{'anno_path': 'your_path', 'data_root': '', 'media_type': 'video'}, {'anno_path': 'your_path', 'data_root': '', 'media_type': 'image'}, {'anno_path': 'your_path', 'data_root': '', 'media_type': 'image', 'jump_filter': True}, {'anno_path': 'your_path', 'data_root': '', 'media_type': 'image', 'jump_filter': True}, {'anno_path': 'your_path', 'data_root': '', 'media_type': 'image'}, {'anno_path': 'your_path', 'data_root': '', 'media_type': 'image'}]
+      debug: [{'anno_path': 'your_path', 'data_root': '', 'media_type': 'image'}, {'anno_path': 'your_path', 'data_root': '', 'media_type': 'video'}]
+      msrvtt_1k_test: {
+          anno_path: MSRVTT_JSFUSION_test.csv
+          data_root: /root/MSRVTT/MSRVTT_Videos
+          media_type: video }
+      didemo_ret_test: {
+          anno_path: your_path
+          data_root: 
+          media_type: video
+          is_paragraph_retrieval: True
+          trimmed30: True
+          max_txt_l: 64 }
+      anet_ret_val: {
+          anno_path: your_path
+          data_root: 
+          media_type: video
+          is_paragraph_retrieval: True
+          max_txt_l: 150 }
+      lsmdc_ret_test_1000: {
+          anno_path: your_path
+          data_root: 
+          media_type: video }
+      vatex_ch_ret_val: {
+          anno_path: your_path
+          data_root: 
+          media_type: video }
+      vatex_en_ret_val: {
+          anno_path: your_path
+          data_root: 
+          media_type: video }
+      k400_act_val: {
+          anno_path: your_path
+          data_root: 
+          is_act_rec: True }
+      k600_act_val: {
+          anno_path: your_path
+          data_root: 
+          media_type: video
+          is_act_rec: True }
+      k700_act_val: {
+          anno_path: your_path
+          data_root: 
+          media_type: video
+          is_act_rec: True }
+      mit_act_val: {
+          anno_path: your_path
+          data_root: 
+          media_type: video
+          is_act_rec: True }
+      ucf101_act_val: {
+          anno_path: your_path
+          data_root: 
+          media_type: video
+          is_act_rec: True }
+      hmdb51_act_val: {
+          anno_path: your_path
+          data_root: 
+          media_type: video
+          is_act_rec: True }
+      ssv2_mc_val: {
+          anno_path: your_path
+          data_root: 
+          media_type: video }
+      charades_mc_test: {
+          anno_path: your_path
+          data_root: 
+          media_type: video }
+      anet_ret_train: {
+          anno_path: your_path
+          data_root: 
+          media_type: video
+          is_paragraph_retrieval: True
+          max_txt_l: 150 }
+      didemo_ret_train: {
+          anno_path: your_path
+          data_root: 
+          media_type: video
+          is_paragraph_retrieval: True
+          trimmed30: True
+          max_txt_l: 64 }
+      didemo_ret_val: {
+          anno_path: your_path
+          data_root: 
+          media_type: video
+          is_paragraph_retrieval: True
+          trimmed30: True
+          max_txt_l: 64 }
+      lsmdc_ret_train: {
+          anno_path: your_path
+          data_root: 
+          media_type: video
+          max_txt_l: 96 }
+      lsmdc_ret_val: {
+          anno_path: your_path
+          data_root: 
+          media_type: video
+          max_txt_l: 96 }
+      msrvtt_ret_train9k: {
+          anno_path: MSRVTT_data.json
+          data_root: /root/MSRVTT/MSRVTT_Videos
+          media_type: video }
+      msrvtt_ret_test1k: {
+          anno_path: your_path
+          data_root: 
+          media_type: video }
+      msvd_ret_train: {
+          anno_path: your_path
+          data_root: 
+          media_type: video
+          max_txt_l: 64
+          has_multi_txt_gt: True }
+      msvd_ret_val: {
+          anno_path: your_path
+          data_root: 
+          media_type: video
+          max_txt_l: 64 }
+      msvd_ret_test: {
+          anno_path: your_path
+          data_root: 
+          media_type: video
+          max_txt_l: 64 }
+      vatex_en_ret_train: {
+          anno_path: your_path
+          data_root: 
+          media_type: video
+          has_multi_txt_gt: True }
+      audiocaps_ret_train: {
+          anno_path: your_path
+          data_root: 
+          media_type: audio }
+      audiocaps_ret_test: {
+          anno_path: your_path
+          data_root: 
+          media_type: audio }
+      clothov1_ret_train: {
+          anno_path: your_path
+          data_root: 
+          media_type: audio }
+      clothov1_ret_test: {
+          anno_path: your_path
+          data_root: 
+          media_type: audio }
+      clothov2_ret_train: {
+          anno_path: your_path
+          data_root: 
+          media_type: audio }
+      clothov2_ret_test: {
+          anno_path: your_path
+          data_root: 
+          media_type: audio } }
+  VisionEncoders: {
+
+  TextEncoders: {
+      bert: {
+          name: bert_base
+          pretrained: bert-base-uncased
+          config: configs/config_bert.json
+          d_model: 768
+          fusion_layer: 9 }
+      bert_large: {
+          name: bert_large
+          pretrained: bert-large-uncased
+          config: configs/config_bert_large.json
+          d_model: 1024
+          fusion_layer: 19 }
+      med_bert: {
+          name: med_bert_base
+          pretrained: bert-base-uncased
+          config: configs/med_config.json
+          d_model: 768 }
+      med_bert_large: {
+          name: med_bert_large
+          pretrained: bert-base-uncased
+          config: configs/med_large_config.json
+          d_model: 768 } }
+  train_file: {
+      anno_path: /root/hmdb51_webvid/train.json
+      data_root: /root/hmdb51_webvid/train
+      media_type: video
+      is_act_rec: True }
+  test_file: {
+      act_val: {
+          anno_path: /root/hmdb51_webvid/val.json
+          data_root: /root/hmdb51_webvid/val
+          media_type: video
+          is_act_rec: True } }
+  test_types: ['act_val']
+  num_workers: 4
+  stop_key: act_val_emb/
+  num_frames: 8
+  num_frames_test: 8
+  batch_size: 32
+  batch_size_test: 64
+  max_txt_l: 32
+  inputs: {
+      image_res: 224
+      video_input: {
+          num_frames: 8
+          sample_type: rand
+          num_frames_test: 8
+          sample_type_test: middle
+          random_aug: False }
+      max_txt_l: {
+          image: 32
+          video: 32 }
+      batch_size: {
+          image: 32
+          video: 32 }
+      batch_size_test: {
+          image: 64
+          video: 64 } }
+  model: {
+      model_cls: InternVideo2_CLIP_small
+      vision_encoder: {
+          name: internvideo2
+          in_chans: 3
+          patch_size: 14
+          img_size: 224
+          qkv_bias: False
+          drop_path_rate: 0.0
+          head_drop_path_rate: 0.0
+          embed_dim: 384
+          num_heads: 6
+          mlp_ratio: 4
+          init_values: 0.1
+          qk_normalization: True
+          depth: 12
+          use_flash_attn: True
+          use_fused_rmsnorm: True
+          use_fused_mlp: True
+          fused_mlp_heuristic: 1
+          drop_cls_token: False
+          attn_pool_num_heads: 16
+          clip_embed_dim: 768
+          layerscale_no_force_fp32: True
+          num_frames: 8
+          tubelet_size: 1
+          sep_pos_embed: False
+          use_checkpoint: False
+          checkpoint_num: 0
+          align_dim: 512 }
+      text_encoder: {
+          name: mobileclip_b }
+      temp: 0.01
+      temp_min: 0.01
+      freeze_vision: True
+      open_vision_clip_projector: True
+      freeze_text: True
+      open_text_projection: False
+      vision_ckpt_path: /root/InternVideo/InternVideo2/multi_modality/model_cache/s14/S14_dist_1B_stage2.bin
+      load_vision_ckpt_from_internvideo2_stage2: False
+      text_ckpt_path: /root/InternVideo/InternVideo2/multi_modality/model_cache/s14/mobileclip_blt.pt }
+  criterion: {
+      loss_weight: {
+          vtc: 1.0 } }
+  optimizer: {
+      opt: adamW
+      lr: 0.0008
+      opt_betas: [0.9, 0.999]
+      weight_decay: 0.05
+      max_grad_norm: 3.0
+      different_lr: {
+          enable: False
+          module_names: []
+          lr: 0.001 } }
+  scheduler: {
+      sched: cosine
+      epochs: 10
+      min_lr_multi: 0.01
+      warmup_epochs: 1 }
+  evaluate: False
+  deep_fusion: False
+  evaluation: {
+      eval_frame_ensemble: concat
+      eval_x_only: False
+      k_test: 128
+      eval_offload: True }
+  use_half_precision: True
+  use_bf16: True
+  gradient_checkpointing: True
+  wandb: {
+      enable: False
+      entity: likunchang
+      project: InternVideo2_CLIP }
+  dist_url: env://
+  device: cuda
+  mode: pt
+  output_dir: /root/InternVideo/InternVideo2/multi_modality/scripts/evaluation/clip/zero_shot/S14/zs_hmdb51
+  resume: False
+  debug: False
+  log_freq: 10
+  seed: 42
+  save_latest: True
+  save_iter: 500
+  auto_resume: True
+  pretrained_path: /root/InternVideo/InternVideo2/multi_modality/scripts/evaluation/clip/zero_shot/S14/zs_hmdb51_train_visison/ckpt_latest.pth
+  deepspeed: {
+      enable: False
+      stage: 0 }
+  rank: 0
+  world_size: 2
+  gpu: 0
+  distributed: True
+  dist_backend: nccl }
+2025-08-06T22:36:29 | INFO | __main__ : config: 
+{'available_corpus': {'cc3m': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'image'}, 'cc12m': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'image'}, 'sbu': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'image'}, 'vg': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'image', 'jump_filter': True}, 'coco': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'image', 'jump_filter': True}, 'laion_2b': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'image', 'jump_filter': True}, 'laion_coco': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'image', 'jump_filter': True}, 'laion_pop': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'image', 'jump_filter': True}, 'webvid_fuse_10m': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'video', 'jump_filter': True}, 'internvid_v1': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'video', 'jump_filter': True}, 'internvid_v2_avs_private': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'audio_video', 'read_clip_from_video': False, 'read_audio_from_video': True, 'zero_audio_padding_for_video': True, 'caption_augmentation': {'caption_sample_type': 'avs_all'}, 'jump_filter': True}, 'webvid': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'video'}, 'webvid_10m': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'video'}, 'wavcaps_400k': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'audio'}, 'cc3m_debug': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'image'}, 'webvid_debug': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'video'}, 'pretrain_example_data_1B': [{'anno_path': 'your_path', 'data_root': '', 'media_type': 'image'}, {'anno_path': 'your_path', 'data_root': '', 'media_type': 'video'}], 'pretrain_example_data_6B': [{'anno_path': 'your_path', 'data_root': '', 'media_type': 'image'}, {'anno_path': 'your_path', 'data_root': '', 'media_type': 'video'}, {'anno_path': 'your_path', 'data_root': '', 'media_type': 'audio_video', 'read_clip_from_video': False, 'read_audio_from_video': True, 'zero_audio_padding_for_video': True, 'caption_augmentation': {'caption_sample_type': 'avs_all'}, 'jump_filter': True}], 'data_25m': [{'anno_path': 'your_path', 'data_root': '', 'media_type': 'video'}, {'anno_path': 'your_path', 'data_root': '', 'media_type': 'image'}, {'anno_path': 'your_path', 'data_root': '', 'media_type': 'image', 'jump_filter': True}, {'anno_path': 'your_path', 'data_root': '', 'media_type': 'image', 'jump_filter': True}, {'anno_path': 'your_path', 'data_root': '', 'media_type': 'image'}, {'anno_path': 'your_path', 'data_root': '', 'media_type': 'image'}], 'debug': [{'anno_path': 'your_path', 'data_root': '', 'media_type': 'image'}, {'anno_path': 'your_path', 'data_root': '', 'media_type': 'video'}], 'msrvtt_1k_test': {'anno_path': 'MSRVTT_JSFUSION_test.csv', 'data_root': '/root/MSRVTT/MSRVTT_Videos', 'media_type': 'video'}, 'didemo_ret_test': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'video', 'is_paragraph_retrieval': True, 'trimmed30': True, 'max_txt_l': 64}, 'anet_ret_val': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'video', 'is_paragraph_retrieval': True, 'max_txt_l': 150}, 'lsmdc_ret_test_1000': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'video'}, 'vatex_ch_ret_val': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'video'}, 'vatex_en_ret_val': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'video'}, 'k400_act_val': {'anno_path': 'your_path', 'data_root': '', 'is_act_rec': True}, 'k600_act_val': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'video', 'is_act_rec': True}, 'k700_act_val': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'video', 'is_act_rec': True}, 'mit_act_val': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'video', 'is_act_rec': True}, 'ucf101_act_val': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'video', 'is_act_rec': True}, 'hmdb51_act_val': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'video', 'is_act_rec': True}, 'ssv2_mc_val': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'video'}, 'charades_mc_test': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'video'}, 'anet_ret_train': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'video', 'is_paragraph_retrieval': True, 'max_txt_l': 150}, 'didemo_ret_train': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'video', 'is_paragraph_retrieval': True, 'trimmed30': True, 'max_txt_l': 64}, 'didemo_ret_val': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'video', 'is_paragraph_retrieval': True, 'trimmed30': True, 'max_txt_l': 64}, 'lsmdc_ret_train': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'video', 'max_txt_l': 96}, 'lsmdc_ret_val': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'video', 'max_txt_l': 96}, 'msrvtt_ret_train9k': {'anno_path': 'MSRVTT_data.json', 'data_root': '/root/MSRVTT/MSRVTT_Videos', 'media_type': 'video'}, 'msrvtt_ret_test1k': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'video'}, 'msvd_ret_train': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'video', 'max_txt_l': 64, 'has_multi_txt_gt': True}, 'msvd_ret_val': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'video', 'max_txt_l': 64}, 'msvd_ret_test': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'video', 'max_txt_l': 64}, 'vatex_en_ret_train': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'video', 'has_multi_txt_gt': True}, 'audiocaps_ret_train': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'audio'}, 'audiocaps_ret_test': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'audio'}, 'clothov1_ret_train': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'audio'}, 'clothov1_ret_test': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'audio'}, 'clothov2_ret_train': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'audio'}, 'clothov2_ret_test': {'anno_path': 'your_path', 'data_root': '', 'media_type': 'audio'}}, 'VisionEncoders': {}, 'TextEncoders': {'bert': {'name': 'bert_base', 'pretrained': 'bert-base-uncased', 'config': 'configs/config_bert.json', 'd_model': 768, 'fusion_layer': 9}, 'bert_large': {'name': 'bert_large', 'pretrained': 'bert-large-uncased', 'config': 'configs/config_bert_large.json', 'd_model': 1024, 'fusion_layer': 19}, 'med_bert': {'name': 'med_bert_base', 'pretrained': 'bert-base-uncased', 'config': 'configs/med_config.json', 'd_model': 768}, 'med_bert_large': {'name': 'med_bert_large', 'pretrained': 'bert-base-uncased', 'config': 'configs/med_large_config.json', 'd_model': 768}}, 'train_file': {'anno_path': '/root/hmdb51_webvid/train.json', 'data_root': '/root/hmdb51_webvid/train', 'media_type': 'video', 'is_act_rec': True}, 'test_file': {'act_val': {'anno_path': '/root/hmdb51_webvid/val.json', 'data_root': '/root/hmdb51_webvid/val', 'media_type': 'video', 'is_act_rec': True}}, 'test_types': ['act_val'], 'num_workers': 4, 'stop_key': 'act_val_emb/', 'num_frames': 8, 'num_frames_test': 8, 'batch_size': 32, 'batch_size_test': 64, 'max_txt_l': 32, 'inputs': {'image_res': 224, 'video_input': {'num_frames': 8, 'sample_type': 'rand', 'num_frames_test': 8, 'sample_type_test': 'middle', 'random_aug': False}, 'max_txt_l': {'image': 32, 'video': 32}, 'batch_size': {'image': 32, 'video': 32}, 'batch_size_test': {'image': 64, 'video': 64}}, 'model': {'model_cls': 'InternVideo2_CLIP_small', 'vision_encoder': {'name': 'internvideo2', 'in_chans': 3, 'patch_size': 14, 'img_size': 224, 'qkv_bias': False, 'drop_path_rate': 0.0, 'head_drop_path_rate': 0.0, 'embed_dim': 384, 'num_heads': 6, 'mlp_ratio': 4, 'init_values': 0.1, 'qk_normalization': True, 'depth': 12, 'use_flash_attn': True, 'use_fused_rmsnorm': True, 'use_fused_mlp': True, 'fused_mlp_heuristic': 1, 'drop_cls_token': False, 'attn_pool_num_heads': 16, 'clip_embed_dim': 768, 'layerscale_no_force_fp32': True, 'num_frames': 8, 'tubelet_size': 1, 'sep_pos_embed': False, 'use_checkpoint': False, 'checkpoint_num': 0, 'align_dim': 512}, 'text_encoder': {'name': 'mobileclip_b'}, 'temp': 0.01, 'temp_min': 0.01, 'freeze_vision': True, 'open_vision_clip_projector': True, 'freeze_text': True, 'open_text_projection': False, 'vision_ckpt_path': '/root/InternVideo/InternVideo2/multi_modality/model_cache/s14/S14_dist_1B_stage2.bin', 'load_vision_ckpt_from_internvideo2_stage2': False, 'text_ckpt_path': '/root/InternVideo/InternVideo2/multi_modality/model_cache/s14/mobileclip_blt.pt'}, 'criterion': {'loss_weight': {'vtc': 1.0}}, 'optimizer': {'opt': 'adamW', 'lr': 0.0008, 'opt_betas': [0.9, 0.999], 'weight_decay': 0.05, 'max_grad_norm': 3.0, 'different_lr': {'enable': False, 'module_names': [], 'lr': 0.001}}, 'scheduler': {'sched': 'cosine', 'epochs': 10, 'min_lr_multi': 0.01, 'warmup_epochs': 1}, 'evaluate': False, 'deep_fusion': False, 'evaluation': {'eval_frame_ensemble': 'concat', 'eval_x_only': False, 'k_test': 128, 'eval_offload': True}, 'use_half_precision': True, 'use_bf16': True, 'gradient_checkpointing': True, 'wandb': {'enable': False, 'entity': 'likunchang', 'project': 'InternVideo2_CLIP'}, 'dist_url': 'env://', 'device': 'cuda', 'mode': 'pt', 'output_dir': '/root/InternVideo/InternVideo2/multi_modality/scripts/evaluation/clip/zero_shot/S14/zs_hmdb51', 'resume': False, 'debug': False, 'log_freq': 10, 'seed': 42, 'save_latest': True, 'save_iter': 500, 'auto_resume': True, 'pretrained_path': '/root/InternVideo/InternVideo2/multi_modality/scripts/evaluation/clip/zero_shot/S14/zs_hmdb51_train_visison/ckpt_latest.pth', 'deepspeed': {'enable': False, 'stage': 0}, 'rank': 0, 'world_size': 2, 'gpu': 0, 'distributed': True, 'dist_backend': 'nccl'}
+2025-08-06T22:36:29 | INFO | __main__ : train_file: {'anno_path': '/root/hmdb51_webvid/train.json', 'data_root': '/root/hmdb51_webvid/train', 'media_type': 'video', 'is_act_rec': True}
+2025-08-06T22:36:29 | INFO | tasks_clip.pretrain : Creating dataset for ret
+2025-08-06T22:36:29 | WARNING | dataset : Make sure that you don't need audio input!!!
+2025-08-06T22:36:29 | INFO | dataset : dataset_type: ret_train media_type: video dataset_cls: <class 'dataset.ret_dataset.VidTxtRetTrainDataset'>
+2025-08-06T22:36:29 | INFO | dataset : dataset_type=ret_train, train_file={'anno_path': '/root/hmdb51_webvid/train.json', 'data_root': '/root/hmdb51_webvid/train', 'media_type': 'video', 'is_act_rec': True}
+2025-08-06T22:36:29 | INFO | dataset : {'ann_file': {'anno_path': '/root/hmdb51_webvid/train.json', 'data_root': '/root/hmdb51_webvid/train', 'media_type': 'video', 'is_act_rec': True}, 'transform': Compose(
+    Lambda()
+    RandomResizedCrop(size=(224, 224), scale=(0.5, 1.0), ratio=(0.75, 1.3333), interpolation=bicubic, antialias=True)
+    RandomHorizontalFlip(p=0.5)
+    Lambda()
+    Normalize(mean=(0.485, 0.456, 0.406), std=(0.229, 0.224, 0.225))
+), 'video_reader_type': 'decord', 'sample_type': 'rand', 'num_frames': 8, 'num_tries': 10}
+2025-08-06T22:36:29 | INFO | dataset : train_transform:
+2025-08-06T22:36:29 | INFO | dataset : Compose(
+    Lambda()
+    RandomResizedCrop(size=(224, 224), scale=(0.5, 1.0), ratio=(0.75, 1.3333), interpolation=bicubic, antialias=True)
+    RandomHorizontalFlip(p=0.5)
+    Lambda()
+    Normalize(mean=(0.485, 0.456, 0.406), std=(0.229, 0.224, 0.225))
+)
+2025-08-06T22:36:29 | WARNING | dataset : Make sure that you don't need audio input!!!
+2025-08-06T22:36:29 | INFO | dataset : dataset_type: ret_eval media_type: video dataset_cls: <class 'dataset.ret_dataset.VidTxtRetEvalDataset'>
+2025-08-06T22:36:29 | INFO | dataset : dataset_type=ret_eval, test_file={'anno_path': '/root/hmdb51_webvid/val.json', 'data_root': '/root/hmdb51_webvid/val', 'media_type': 'video', 'is_act_rec': True}
+2025-08-06T22:36:29 | INFO | dataset : {'ann_file': {'anno_path': '/root/hmdb51_webvid/val.json', 'data_root': '/root/hmdb51_webvid/val', 'media_type': 'video', 'is_act_rec': True}, 'transform': Compose(
+    Resize(size=(224, 224), interpolation=bicubic, max_size=None, antialias=True)
+    Lambda()
+    Normalize(mean=(0.485, 0.456, 0.406), std=(0.229, 0.224, 0.225))
+), 'video_reader_type': 'decord', 'sample_type': 'middle', 'num_frames': 8, 'num_tries': 1}
+2025-08-06T22:36:29 | INFO | dataset : test_transform:
+2025-08-06T22:36:29 | INFO | dataset : Compose(
+    Resize(size=(224, 224), interpolation=bicubic, max_size=None, antialias=True)
+    Lambda()
+    Normalize(mean=(0.485, 0.456, 0.406), std=(0.229, 0.224, 0.225))
+)
+2025-08-06T22:36:29 | INFO | dataset.ret_dataset : Action recognition, number of prompts: 16
+2025-08-06T22:36:29 | INFO | dataset.ret_dataset : Action recognition, number of classes: 816
+2025-08-06T22:36:29 | INFO | dataset.ret_dataset : Action recognition, number of prompts: 16
+2025-08-06T22:36:29 | INFO | dataset.ret_dataset : Action recognition, number of classes: 816
+2025-08-06T22:36:29 | INFO | tasks_clip.shared_utils : Creating model
+2025-08-06T22:36:29 | INFO | models.backbones.internvideo2.internvideo2_clip_vision : 4
+2025-08-06T22:36:29 | INFO | models.backbones.internvideo2.internvideo2_clip_vision : Use joint position embedding
+2025-08-06T22:36:29 | INFO | models.backbones.internvideo2.internvideo2_clip_vision : Droppath rate: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+2025-08-06T22:36:29 | INFO | models.backbones.internvideo2.internvideo2_clip_vision : Checkpoint list: [False, False, False, False, False, False, False, False, False, False, False, False]
+2025-08-06T22:36:29 | INFO | models.backbones.internvideo2.internvideo2_clip_vision : Init pos_embed from sincos pos_embed
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze cls_token
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze pos_embed
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze patch_embed.proj.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze patch_embed.proj.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.0.norm1.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.0.attn.qkv.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.0.attn.proj.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.0.attn.proj.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.0.attn.q_norm.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.0.attn.k_norm.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.0.ls1.gamma
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.0.norm2.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.0.mlp.fc1.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.0.mlp.fc1.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.0.mlp.fc2.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.0.mlp.fc2.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.0.ls2.gamma
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.1.norm1.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.1.attn.qkv.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.1.attn.proj.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.1.attn.proj.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.1.attn.q_norm.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.1.attn.k_norm.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.1.ls1.gamma
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.1.norm2.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.1.mlp.fc1.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.1.mlp.fc1.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.1.mlp.fc2.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.1.mlp.fc2.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.1.ls2.gamma
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.2.norm1.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.2.attn.qkv.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.2.attn.proj.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.2.attn.proj.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.2.attn.q_norm.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.2.attn.k_norm.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.2.ls1.gamma
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.2.norm2.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.2.mlp.fc1.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.2.mlp.fc1.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.2.mlp.fc2.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.2.mlp.fc2.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.2.ls2.gamma
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.3.norm1.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.3.attn.qkv.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.3.attn.proj.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.3.attn.proj.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.3.attn.q_norm.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.3.attn.k_norm.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.3.ls1.gamma
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.3.norm2.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.3.mlp.fc1.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.3.mlp.fc1.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.3.mlp.fc2.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.3.mlp.fc2.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.3.ls2.gamma
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.4.norm1.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.4.attn.qkv.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.4.attn.proj.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.4.attn.proj.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.4.attn.q_norm.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.4.attn.k_norm.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.4.ls1.gamma
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.4.norm2.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.4.mlp.fc1.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.4.mlp.fc1.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.4.mlp.fc2.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.4.mlp.fc2.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.4.ls2.gamma
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.5.norm1.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.5.attn.qkv.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.5.attn.proj.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.5.attn.proj.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.5.attn.q_norm.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.5.attn.k_norm.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.5.ls1.gamma
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.5.norm2.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.5.mlp.fc1.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.5.mlp.fc1.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.5.mlp.fc2.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.5.mlp.fc2.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.5.ls2.gamma
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.6.norm1.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.6.attn.qkv.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.6.attn.proj.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.6.attn.proj.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.6.attn.q_norm.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.6.attn.k_norm.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.6.ls1.gamma
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.6.norm2.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.6.mlp.fc1.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.6.mlp.fc1.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.6.mlp.fc2.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.6.mlp.fc2.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.6.ls2.gamma
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.7.norm1.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.7.attn.qkv.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.7.attn.proj.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.7.attn.proj.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.7.attn.q_norm.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.7.attn.k_norm.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.7.ls1.gamma
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.7.norm2.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.7.mlp.fc1.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.7.mlp.fc1.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.7.mlp.fc2.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.7.mlp.fc2.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.7.ls2.gamma
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.8.norm1.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.8.attn.qkv.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.8.attn.proj.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.8.attn.proj.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.8.attn.q_norm.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.8.attn.k_norm.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.8.ls1.gamma
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.8.norm2.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.8.mlp.fc1.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.8.mlp.fc1.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.8.mlp.fc2.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.8.mlp.fc2.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.8.ls2.gamma
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.9.norm1.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.9.attn.qkv.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.9.attn.proj.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.9.attn.proj.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.9.attn.q_norm.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.9.attn.k_norm.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.9.ls1.gamma
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.9.norm2.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.9.mlp.fc1.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.9.mlp.fc1.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.9.mlp.fc2.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.9.mlp.fc2.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.9.ls2.gamma
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.10.norm1.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.10.attn.qkv.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.10.attn.proj.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.10.attn.proj.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.10.attn.q_norm.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.10.attn.k_norm.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.10.ls1.gamma
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.10.norm2.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.10.mlp.fc1.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.10.mlp.fc1.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.10.mlp.fc2.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.10.mlp.fc2.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.10.ls2.gamma
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.11.norm1.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.11.attn.qkv.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.11.attn.proj.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.11.attn.proj.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.11.attn.q_norm.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.11.attn.k_norm.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.11.ls1.gamma
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.11.norm2.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.11.mlp.fc1.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.11.mlp.fc1.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.11.mlp.fc2.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.11.mlp.fc2.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze blocks.11.ls2.gamma
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Unfreeze clip_projector.norm1_q.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Unfreeze clip_projector.norm1_q.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Unfreeze clip_projector.norm1_k.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Unfreeze clip_projector.norm1_k.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Unfreeze clip_projector.norm1_v.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Unfreeze clip_projector.norm1_v.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Unfreeze clip_projector.cross_attn.q_bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Unfreeze clip_projector.cross_attn.k_bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Unfreeze clip_projector.cross_attn.v_bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Unfreeze clip_projector.cross_attn.q.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Unfreeze clip_projector.cross_attn.k.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Unfreeze clip_projector.cross_attn.v.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Unfreeze clip_projector.cross_attn.proj.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Unfreeze clip_projector.cross_attn.proj.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze projection_layer
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze embedding_layer.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze positional_embedding.pos_embed.pos_embed
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.0.pre_norm_mha.0.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.0.pre_norm_mha.0.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.0.pre_norm_mha.1.qkv_proj.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.0.pre_norm_mha.1.qkv_proj.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.0.pre_norm_mha.1.out_proj.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.0.pre_norm_mha.1.out_proj.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.0.pre_norm_ffn.0.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.0.pre_norm_ffn.0.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.0.pre_norm_ffn.1.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.0.pre_norm_ffn.1.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.0.pre_norm_ffn.4.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.0.pre_norm_ffn.4.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.1.pre_norm_mha.0.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.1.pre_norm_mha.0.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.1.pre_norm_mha.1.qkv_proj.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.1.pre_norm_mha.1.qkv_proj.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.1.pre_norm_mha.1.out_proj.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.1.pre_norm_mha.1.out_proj.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.1.pre_norm_ffn.0.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.1.pre_norm_ffn.0.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.1.pre_norm_ffn.1.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.1.pre_norm_ffn.1.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.1.pre_norm_ffn.4.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.1.pre_norm_ffn.4.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.2.pre_norm_mha.0.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.2.pre_norm_mha.0.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.2.pre_norm_mha.1.qkv_proj.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.2.pre_norm_mha.1.qkv_proj.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.2.pre_norm_mha.1.out_proj.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.2.pre_norm_mha.1.out_proj.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.2.pre_norm_ffn.0.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.2.pre_norm_ffn.0.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.2.pre_norm_ffn.1.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.2.pre_norm_ffn.1.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.2.pre_norm_ffn.4.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.2.pre_norm_ffn.4.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.3.pre_norm_mha.0.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.3.pre_norm_mha.0.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.3.pre_norm_mha.1.qkv_proj.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.3.pre_norm_mha.1.qkv_proj.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.3.pre_norm_mha.1.out_proj.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.3.pre_norm_mha.1.out_proj.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.3.pre_norm_ffn.0.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.3.pre_norm_ffn.0.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.3.pre_norm_ffn.1.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.3.pre_norm_ffn.1.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.3.pre_norm_ffn.4.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.3.pre_norm_ffn.4.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.4.pre_norm_mha.0.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.4.pre_norm_mha.0.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.4.pre_norm_mha.1.qkv_proj.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.4.pre_norm_mha.1.qkv_proj.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.4.pre_norm_mha.1.out_proj.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.4.pre_norm_mha.1.out_proj.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.4.pre_norm_ffn.0.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.4.pre_norm_ffn.0.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.4.pre_norm_ffn.1.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.4.pre_norm_ffn.1.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.4.pre_norm_ffn.4.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.4.pre_norm_ffn.4.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.5.pre_norm_mha.0.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.5.pre_norm_mha.0.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.5.pre_norm_mha.1.qkv_proj.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.5.pre_norm_mha.1.qkv_proj.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.5.pre_norm_mha.1.out_proj.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.5.pre_norm_mha.1.out_proj.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.5.pre_norm_ffn.0.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.5.pre_norm_ffn.0.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.5.pre_norm_ffn.1.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.5.pre_norm_ffn.1.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.5.pre_norm_ffn.4.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.5.pre_norm_ffn.4.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.6.pre_norm_mha.0.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.6.pre_norm_mha.0.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.6.pre_norm_mha.1.qkv_proj.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.6.pre_norm_mha.1.qkv_proj.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.6.pre_norm_mha.1.out_proj.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.6.pre_norm_mha.1.out_proj.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.6.pre_norm_ffn.0.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.6.pre_norm_ffn.0.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.6.pre_norm_ffn.1.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.6.pre_norm_ffn.1.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.6.pre_norm_ffn.4.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.6.pre_norm_ffn.4.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.7.pre_norm_mha.0.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.7.pre_norm_mha.0.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.7.pre_norm_mha.1.qkv_proj.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.7.pre_norm_mha.1.qkv_proj.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.7.pre_norm_mha.1.out_proj.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.7.pre_norm_mha.1.out_proj.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.7.pre_norm_ffn.0.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.7.pre_norm_ffn.0.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.7.pre_norm_ffn.1.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.7.pre_norm_ffn.1.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.7.pre_norm_ffn.4.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.7.pre_norm_ffn.4.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.8.pre_norm_mha.0.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.8.pre_norm_mha.0.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.8.pre_norm_mha.1.qkv_proj.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.8.pre_norm_mha.1.qkv_proj.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.8.pre_norm_mha.1.out_proj.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.8.pre_norm_mha.1.out_proj.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.8.pre_norm_ffn.0.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.8.pre_norm_ffn.0.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.8.pre_norm_ffn.1.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.8.pre_norm_ffn.1.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.8.pre_norm_ffn.4.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.8.pre_norm_ffn.4.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.9.pre_norm_mha.0.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.9.pre_norm_mha.0.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.9.pre_norm_mha.1.qkv_proj.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.9.pre_norm_mha.1.qkv_proj.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.9.pre_norm_mha.1.out_proj.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.9.pre_norm_mha.1.out_proj.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.9.pre_norm_ffn.0.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.9.pre_norm_ffn.0.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.9.pre_norm_ffn.1.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.9.pre_norm_ffn.1.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.9.pre_norm_ffn.4.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.9.pre_norm_ffn.4.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.10.pre_norm_mha.0.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.10.pre_norm_mha.0.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.10.pre_norm_mha.1.qkv_proj.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.10.pre_norm_mha.1.qkv_proj.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.10.pre_norm_mha.1.out_proj.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.10.pre_norm_mha.1.out_proj.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.10.pre_norm_ffn.0.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.10.pre_norm_ffn.0.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.10.pre_norm_ffn.1.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.10.pre_norm_ffn.1.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.10.pre_norm_ffn.4.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.10.pre_norm_ffn.4.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.11.pre_norm_mha.0.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.11.pre_norm_mha.0.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.11.pre_norm_mha.1.qkv_proj.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.11.pre_norm_mha.1.qkv_proj.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.11.pre_norm_mha.1.out_proj.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.11.pre_norm_mha.1.out_proj.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.11.pre_norm_ffn.0.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.11.pre_norm_ffn.0.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.11.pre_norm_ffn.1.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.11.pre_norm_ffn.1.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.11.pre_norm_ffn.4.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze transformer.11.pre_norm_ffn.4.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze final_layer_norm.weight
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Freeze final_layer_norm.bias
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Load vision_encoder checkpoint from /root/InternVideo/InternVideo2/multi_modality/model_cache/s14/S14_dist_1B_stage2.bin
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : Load text_encoder checkpoint from /root/InternVideo/InternVideo2/multi_modality/model_cache/s14/mobileclip_blt.pt
+2025-08-06T22:36:30 | INFO | models.internvideo2_clip_small : _IncompatibleKeys(missing_keys=['temp', 'vision_align.0.weight', 'vision_align.0.bias', 'vision_align.1.weight', 'vision_align.1.bias'], unexpected_keys=[])
+2025-08-06T22:36:30 | INFO | tasks_clip.shared_utils : Change to bfloat16 for model
+2025-08-06T22:36:30 | INFO | utils.optimizer : diff_names: [], diff_lr: None
+2025-08-06T22:36:30 | INFO | utils.optimizer : param module.temp: wd: 0, lr: 0.0008
+2025-08-06T22:36:30 | INFO | utils.optimizer : param module.vision_encoder.clip_projector.norm1_q.weight: wd: 0, lr: 0.0008
+2025-08-06T22:36:30 | INFO | utils.optimizer : param module.vision_encoder.clip_projector.norm1_q.bias: wd: 0, lr: 0.0008
+2025-08-06T22:36:30 | INFO | utils.optimizer : param module.vision_encoder.clip_projector.norm1_k.weight: wd: 0, lr: 0.0008
+2025-08-06T22:36:30 | INFO | utils.optimizer : param module.vision_encoder.clip_projector.norm1_k.bias: wd: 0, lr: 0.0008
+2025-08-06T22:36:30 | INFO | utils.optimizer : param module.vision_encoder.clip_projector.norm1_v.weight: wd: 0, lr: 0.0008
+2025-08-06T22:36:30 | INFO | utils.optimizer : param module.vision_encoder.clip_projector.norm1_v.bias: wd: 0, lr: 0.0008
+2025-08-06T22:36:30 | INFO | utils.optimizer : param module.vision_encoder.clip_projector.cross_attn.q_bias: wd: 0, lr: 0.0008
+2025-08-06T22:36:30 | INFO | utils.optimizer : param module.vision_encoder.clip_projector.cross_attn.k_bias: wd: 0, lr: 0.0008
+2025-08-06T22:36:30 | INFO | utils.optimizer : param module.vision_encoder.clip_projector.cross_attn.v_bias: wd: 0, lr: 0.0008
+2025-08-06T22:36:30 | INFO | utils.optimizer : param module.vision_encoder.clip_projector.cross_attn.q.weight: wd: 0.05, lr: 0.0008
+2025-08-06T22:36:30 | INFO | utils.optimizer : param module.vision_encoder.clip_projector.cross_attn.k.weight: wd: 0.05, lr: 0.0008
+2025-08-06T22:36:30 | INFO | utils.optimizer : param module.vision_encoder.clip_projector.cross_attn.v.weight: wd: 0.05, lr: 0.0008
+2025-08-06T22:36:30 | INFO | utils.optimizer : param module.vision_encoder.clip_projector.cross_attn.proj.weight: wd: 0.05, lr: 0.0008
+2025-08-06T22:36:30 | INFO | utils.optimizer : param module.vision_encoder.clip_projector.cross_attn.proj.bias: wd: 0, lr: 0.0008
+2025-08-06T22:36:30 | INFO | utils.optimizer : param module.vision_align.0.weight: wd: 0, lr: 0.0008
+2025-08-06T22:36:30 | INFO | utils.optimizer : param module.vision_align.0.bias: wd: 0, lr: 0.0008
+2025-08-06T22:36:30 | INFO | utils.optimizer : param module.vision_align.1.weight: wd: 0.05, lr: 0.0008
+2025-08-06T22:36:30 | INFO | utils.optimizer : param module.vision_align.1.bias: wd: 0, lr: 0.0008
+2025-08-06T22:36:30 | INFO | utils.optimizer : optimizer -- lr=0.0008 wd=0 len(p)=14
+2025-08-06T22:36:30 | INFO | utils.optimizer : optimizer -- lr=0.0008 wd=0.05 len(p)=5
+2025-08-06T22:36:30 | INFO | tasks_clip.shared_utils : Auto resuming
+2025-08-06T22:36:30 | INFO | tasks_clip.shared_utils : Not found checkpoint in /root/InternVideo/InternVideo2/multi_modality/scripts/evaluation/clip/zero_shot/S14/zs_hmdb51
+2025-08-06T22:36:30 | INFO | tasks_clip.shared_utils : Load pretrained model from /root/InternVideo/InternVideo2/multi_modality/scripts/evaluation/clip/zero_shot/S14/zs_hmdb51_train_visison/ckpt_latest.pth
+2025-08-06T22:36:30 | INFO | tasks_clip.shared_utils : _IncompatibleKeys(missing_keys=['text_encoder.embedding_layer.weight', 'text_encoder.positional_embedding.pos_embed.pos_embed', 'text_encoder.transformer.0.pre_norm_mha.0.weight', 'text_encoder.transformer.0.pre_norm_mha.0.bias', 'text_encoder.transformer.0.pre_norm_mha.1.qkv_proj.weight', 'text_encoder.transformer.0.pre_norm_mha.1.qkv_proj.bias', 'text_encoder.transformer.0.pre_norm_mha.1.out_proj.weight', 'text_encoder.transformer.0.pre_norm_mha.1.out_proj.bias', 'text_encoder.transformer.0.pre_norm_ffn.0.weight', 'text_encoder.transformer.0.pre_norm_ffn.0.bias', 'text_encoder.transformer.0.pre_norm_ffn.1.weight', 'text_encoder.transformer.0.pre_norm_ffn.1.bias', 'text_encoder.transformer.0.pre_norm_ffn.4.weight', 'text_encoder.transformer.0.pre_norm_ffn.4.bias', 'text_encoder.transformer.1.pre_norm_mha.0.weight', 'text_encoder.transformer.1.pre_norm_mha.0.bias', 'text_encoder.transformer.1.pre_norm_mha.1.qkv_proj.weight', 'text_encoder.transformer.1.pre_norm_mha.1.qkv_proj.bias', 'text_encoder.transformer.1.pre_norm_mha.1.out_proj.weight', 'text_encoder.transformer.1.pre_norm_mha.1.out_proj.bias', 'text_encoder.transformer.1.pre_norm_ffn.0.weight', 'text_encoder.transformer.1.pre_norm_ffn.0.bias', 'text_encoder.transformer.1.pre_norm_ffn.1.weight', 'text_encoder.transformer.1.pre_norm_ffn.1.bias', 'text_encoder.transformer.1.pre_norm_ffn.4.weight', 'text_encoder.transformer.1.pre_norm_ffn.4.bias', 'text_encoder.transformer.2.pre_norm_mha.0.weight', 'text_encoder.transformer.2.pre_norm_mha.0.bias', 'text_encoder.transformer.2.pre_norm_mha.1.qkv_proj.weight', 'text_encoder.transformer.2.pre_norm_mha.1.qkv_proj.bias', 'text_encoder.transformer.2.pre_norm_mha.1.out_proj.weight', 'text_encoder.transformer.2.pre_norm_mha.1.out_proj.bias', 'text_encoder.transformer.2.pre_norm_ffn.0.weight', 'text_encoder.transformer.2.pre_norm_ffn.0.bias', 'text_encoder.transformer.2.pre_norm_ffn.1.weight', 'text_encoder.transformer.2.pre_norm_ffn.1.bias', 'text_encoder.transformer.2.pre_norm_ffn.4.weight', 'text_encoder.transformer.2.pre_norm_ffn.4.bias', 'text_encoder.transformer.3.pre_norm_mha.0.weight', 'text_encoder.transformer.3.pre_norm_mha.0.bias', 'text_encoder.transformer.3.pre_norm_mha.1.qkv_proj.weight', 'text_encoder.transformer.3.pre_norm_mha.1.qkv_proj.bias', 'text_encoder.transformer.3.pre_norm_mha.1.out_proj.weight', 'text_encoder.transformer.3.pre_norm_mha.1.out_proj.bias', 'text_encoder.transformer.3.pre_norm_ffn.0.weight', 'text_encoder.transformer.3.pre_norm_ffn.0.bias', 'text_encoder.transformer.3.pre_norm_ffn.1.weight', 'text_encoder.transformer.3.pre_norm_ffn.1.bias', 'text_encoder.transformer.3.pre_norm_ffn.4.weight', 'text_encoder.transformer.3.pre_norm_ffn.4.bias', 'text_encoder.transformer.4.pre_norm_mha.0.weight', 'text_encoder.transformer.4.pre_norm_mha.0.bias', 'text_encoder.transformer.4.pre_norm_mha.1.qkv_proj.weight', 'text_encoder.transformer.4.pre_norm_mha.1.qkv_proj.bias', 'text_encoder.transformer.4.pre_norm_mha.1.out_proj.weight', 'text_encoder.transformer.4.pre_norm_mha.1.out_proj.bias', 'text_encoder.transformer.4.pre_norm_ffn.0.weight', 'text_encoder.transformer.4.pre_norm_ffn.0.bias', 'text_encoder.transformer.4.pre_norm_ffn.1.weight', 'text_encoder.transformer.4.pre_norm_ffn.1.bias', 'text_encoder.transformer.4.pre_norm_ffn.4.weight', 'text_encoder.transformer.4.pre_norm_ffn.4.bias', 'text_encoder.transformer.5.pre_norm_mha.0.weight', 'text_encoder.transformer.5.pre_norm_mha.0.bias', 'text_encoder.transformer.5.pre_norm_mha.1.qkv_proj.weight', 'text_encoder.transformer.5.pre_norm_mha.1.qkv_proj.bias', 'text_encoder.transformer.5.pre_norm_mha.1.out_proj.weight', 'text_encoder.transformer.5.pre_norm_mha.1.out_proj.bias', 'text_encoder.transformer.5.pre_norm_ffn.0.weight', 'text_encoder.transformer.5.pre_norm_ffn.0.bias', 'text_encoder.transformer.5.pre_norm_ffn.1.weight', 'text_encoder.transformer.5.pre_norm_ffn.1.bias', 'text_encoder.transformer.5.pre_norm_ffn.4.weight', 'text_encoder.transformer.5.pre_norm_ffn.4.bias', 'text_encoder.transformer.6.pre_norm_mha.0.weight', 'text_encoder.transformer.6.pre_norm_mha.0.bias', 'text_encoder.transformer.6.pre_norm_mha.1.qkv_proj.weight', 'text_encoder.transformer.6.pre_norm_mha.1.qkv_proj.bias', 'text_encoder.transformer.6.pre_norm_mha.1.out_proj.weight', 'text_encoder.transformer.6.pre_norm_mha.1.out_proj.bias', 'text_encoder.transformer.6.pre_norm_ffn.0.weight', 'text_encoder.transformer.6.pre_norm_ffn.0.bias', 'text_encoder.transformer.6.pre_norm_ffn.1.weight', 'text_encoder.transformer.6.pre_norm_ffn.1.bias', 'text_encoder.transformer.6.pre_norm_ffn.4.weight', 'text_encoder.transformer.6.pre_norm_ffn.4.bias', 'text_encoder.transformer.7.pre_norm_mha.0.weight', 'text_encoder.transformer.7.pre_norm_mha.0.bias', 'text_encoder.transformer.7.pre_norm_mha.1.qkv_proj.weight', 'text_encoder.transformer.7.pre_norm_mha.1.qkv_proj.bias', 'text_encoder.transformer.7.pre_norm_mha.1.out_proj.weight', 'text_encoder.transformer.7.pre_norm_mha.1.out_proj.bias', 'text_encoder.transformer.7.pre_norm_ffn.0.weight', 'text_encoder.transformer.7.pre_norm_ffn.0.bias', 'text_encoder.transformer.7.pre_norm_ffn.1.weight', 'text_encoder.transformer.7.pre_norm_ffn.1.bias', 'text_encoder.transformer.7.pre_norm_ffn.4.weight', 'text_encoder.transformer.7.pre_norm_ffn.4.bias', 'text_encoder.transformer.8.pre_norm_mha.0.weight', 'text_encoder.transformer.8.pre_norm_mha.0.bias', 'text_encoder.transformer.8.pre_norm_mha.1.qkv_proj.weight', 'text_encoder.transformer.8.pre_norm_mha.1.qkv_proj.bias', 'text_encoder.transformer.8.pre_norm_mha.1.out_proj.weight', 'text_encoder.transformer.8.pre_norm_mha.1.out_proj.bias', 'text_encoder.transformer.8.pre_norm_ffn.0.weight', 'text_encoder.transformer.8.pre_norm_ffn.0.bias', 'text_encoder.transformer.8.pre_norm_ffn.1.weight', 'text_encoder.transformer.8.pre_norm_ffn.1.bias', 'text_encoder.transformer.8.pre_norm_ffn.4.weight', 'text_encoder.transformer.8.pre_norm_ffn.4.bias', 'text_encoder.transformer.9.pre_norm_mha.0.weight', 'text_encoder.transformer.9.pre_norm_mha.0.bias', 'text_encoder.transformer.9.pre_norm_mha.1.qkv_proj.weight', 'text_encoder.transformer.9.pre_norm_mha.1.qkv_proj.bias', 'text_encoder.transformer.9.pre_norm_mha.1.out_proj.weight', 'text_encoder.transformer.9.pre_norm_mha.1.out_proj.bias', 'text_encoder.transformer.9.pre_norm_ffn.0.weight', 'text_encoder.transformer.9.pre_norm_ffn.0.bias', 'text_encoder.transformer.9.pre_norm_ffn.1.weight', 'text_encoder.transformer.9.pre_norm_ffn.1.bias', 'text_encoder.transformer.9.pre_norm_ffn.4.weight', 'text_encoder.transformer.9.pre_norm_ffn.4.bias', 'text_encoder.transformer.10.pre_norm_mha.0.weight', 'text_encoder.transformer.10.pre_norm_mha.0.bias', 'text_encoder.transformer.10.pre_norm_mha.1.qkv_proj.weight', 'text_encoder.transformer.10.pre_norm_mha.1.qkv_proj.bias', 'text_encoder.transformer.10.pre_norm_mha.1.out_proj.weight', 'text_encoder.transformer.10.pre_norm_mha.1.out_proj.bias', 'text_encoder.transformer.10.pre_norm_ffn.0.weight', 'text_encoder.transformer.10.pre_norm_ffn.0.bias', 'text_encoder.transformer.10.pre_norm_ffn.1.weight', 'text_encoder.transformer.10.pre_norm_ffn.1.bias', 'text_encoder.transformer.10.pre_norm_ffn.4.weight', 'text_encoder.transformer.10.pre_norm_ffn.4.bias', 'text_encoder.transformer.11.pre_norm_mha.0.weight', 'text_encoder.transformer.11.pre_norm_mha.0.bias', 'text_encoder.transformer.11.pre_norm_mha.1.qkv_proj.weight', 'text_encoder.transformer.11.pre_norm_mha.1.qkv_proj.bias', 'text_encoder.transformer.11.pre_norm_mha.1.out_proj.weight', 'text_encoder.transformer.11.pre_norm_mha.1.out_proj.bias', 'text_encoder.transformer.11.pre_norm_ffn.0.weight', 'text_encoder.transformer.11.pre_norm_ffn.0.bias', 'text_encoder.transformer.11.pre_norm_ffn.1.weight', 'text_encoder.transformer.11.pre_norm_ffn.1.bias', 'text_encoder.transformer.11.pre_norm_ffn.4.weight', 'text_encoder.transformer.11.pre_norm_ffn.4.bias', 'text_encoder.final_layer_norm.weight', 'text_encoder.final_layer_norm.bias'], unexpected_keys=[])
+2025-08-06T22:36:30 | INFO | tasks_clip.shared_utils : Loaded checkpoint from /root/InternVideo/InternVideo2/multi_modality/scripts/evaluation/clip/zero_shot/S14/zs_hmdb51_train_visison/ckpt_latest.pth
+2025-08-06T22:36:30 | INFO | tasks_clip.shared_utils : Cuda memory after create model: 178M, Max mem: 343M
+2025-08-06T22:36:30 | INFO | __main__ : training
+2025-08-06T22:36:30 | INFO | dataset.dataloader : MetaLoader has 1 dataloaders, 84 batches in total
+dataloader index=0 name=video, batch-size=32 length(#batches)=84 
+2025-08-06T22:36:32 | WARNING | py.warnings : /root/InternVideo/InternVideo2/multi_modality/utils/distributed.py:24: UserWarning: torch.distributed.reduce_op is deprecated, please use torch.distributed.ReduceOp instead
+  builtin_warn(*args, **kwargs)
+
+2025-08-06T22:36:32 | WARNING | py.warnings : /root/InternVideo/InternVideo2/multi_modality/utils/distributed.py:24: UserWarning: torch.distributed.reduce_op is deprecated, please use torch.distributed.ReduceOp instead
+  builtin_warn(*args, **kwargs)
+
+2025-08-06T22:36:33 | INFO | utils.basic_utils : Train Epoch: [0]  [ 0/84]  eta: 0:03:54  lr: 0.000010  temperature: 0.0476  video-loss_vtc: 0.9548  time: 2.7872  data: 1.2645  max mem: 1111 res mem: 1522
+2025-08-06T22:36:33 | INFO | torch.nn.parallel.distributed : Reducer buckets have been rebuilt in this iteration.
+2025-08-06T22:36:34 | INFO | utils.basic_utils : Train Epoch: [0]  [10/84]  eta: 0:00:28  lr: 0.000105  temperature: 0.0476  video-loss_vtc: 0.8724  time: 0.3839  data: 0.1269  max mem: 1126 res mem: 1522
+2025-08-06T22:36:37 | INFO | utils.basic_utils : Train Epoch: [0]  [20/84]  eta: 0:00:20  lr: 0.000200  temperature: 0.0469  video-loss_vtc: 0.6674  time: 0.2018  data: 0.0603  max mem: 1126 res mem: 1522
+2025-08-06T22:36:40 | INFO | utils.basic_utils : Train Epoch: [0]  [30/84]  eta: 0:00:17  lr: 0.000295  temperature: 0.0447  video-loss_vtc: 0.7851  time: 0.2836  data: 0.1329  max mem: 1126 res mem: 1522
+2025-08-06T22:36:43 | INFO | utils.basic_utils : Train Epoch: [0]  [40/84]  eta: 0:00:13  lr: 0.000390  temperature: 0.0432  video-loss_vtc: 0.8846  time: 0.2875  data: 0.1329  max mem: 1126 res mem: 1522
+2025-08-06T22:36:46 | INFO | utils.basic_utils : Train Epoch: [0]  [50/84]  eta: 0:00:10  lr: 0.000486  temperature: 0.0442  video-loss_vtc: 1.0363  time: 0.2903  data: 0.0981  max mem: 1126 res mem: 1522
+2025-08-06T22:36:48 | INFO | utils.basic_utils : Train Epoch: [0]  [60/84]  eta: 0:00:07  lr: 0.000581  temperature: 0.0466  video-loss_vtc: 0.9958  time: 0.2860  data: 0.0789  max mem: 1126 res mem: 1522
+2025-08-06T22:36:52 | INFO | utils.basic_utils : Train Epoch: [0]  [70/84]  eta: 0:00:04  lr: 0.000676  temperature: 0.0474  video-loss_vtc: 0.7856  time: 0.2963  data: 0.0716  max mem: 1126 res mem: 1522
+2025-08-06T22:36:54 | INFO | utils.basic_utils : Train Epoch: [0]  [80/84]  eta: 0:00:01  lr: 0.000771  temperature: 0.0469  video-loss_vtc: 0.7111  time: 0.2940  data: 0.0548  max mem: 1126 res mem: 1522
+2025-08-06T22:36:55 | INFO | utils.basic_utils : Train Epoch: [0]  [83/84]  eta: 0:00:00  lr: 0.000800  temperature: 0.0464  video-loss_vtc: 0.7680  time: 0.2836  data: 0.0472  max mem: 1126 res mem: 1522
+2025-08-06T22:36:55 | INFO | utils.basic_utils : Train Epoch: [0] Total time: 0:00:24 (0.2968 s / it)
+2025-08-06T22:36:55 | INFO | __main__ : Averaged train stats: lr: 0.0004  temperature: 0.0460  video-loss_vtc: 0.7958
+2025-08-06T22:36:55 | INFO | tasks_clip.retrieval_utils : Start evaluation for media_type=video
+2025-08-06T22:36:55 | INFO | tasks_clip.retrieval_utils : Computing dual encoder features...
+2025-08-06T22:36:55 | INFO | tasks_clip.retrieval_utils : Finished computing text features
+2025-08-06T22:36:55 | INFO | tasks_clip.retrieval_utils : Using 16 prompts
+2025-08-06T22:36:58 | INFO | utils.basic_utils : extracting image feats  [ 0/22]  eta: 0:00:57    time: 2.6053  data: 2.3441  max mem: 1842 res mem: 2218
+2025-08-06T22:37:09 | INFO | utils.basic_utils : extracting image feats  [21/22]  eta: 0:00:00    time: 0.5465  data: 0.3649  max mem: 1842 res mem: 2218
+2025-08-06T22:37:09 | INFO | utils.basic_utils : extracting image feats Total time: 0:00:13 (0.6278 s / it)
+2025-08-06T22:37:09 | INFO | tasks_clip.retrieval_utils : Finished feature extraction
+2025-08-06T22:37:09 | INFO | tasks_clip.retrieval_utils : Computing ITC scores [dot-product]
+2025-08-06T22:37:10 | INFO | tasks_clip.retrieval_utils : Computing ITC scores [dot-product], done!
+2025-08-06T22:37:10 | INFO | __main__ : Eval results: {'act_val/': {'txt_r1': 84.75, 'txt_r5': 96.37, 'txt_r10': 98.37, 'txt_r_mean': 93.17, 'img_r1': 98.04, 'img_r5': 100.0, 'img_r10': 100.0, 'img_r_mean': 99.35, 'r_mean': 96.26}, 'act_val_emb/': {'txt_r1': 84.53, 'txt_r5': 96.3, 'txt_r10': 98.45, 'txt_r_mean': 93.09, 'img_r1': 96.08, 'img_r5': 100.0, 'img_r10': 100.0, 'img_r_mean': 98.69, 'r_mean': 95.89}}
+2025-08-06T22:37:10 | INFO | __main__ : Epoch 0
+2025-08-06T22:37:10 | INFO | __main__ : 
+              txt_r1  txt_r5  txt_r10  txt_r_mean  img_r1  img_r5  img_r10  img_r_mean  r_mean
+act_val/       84.75   96.37    98.37       93.17   98.04   100.0    100.0       99.35   96.26
+act_val_emb/   84.53   96.30    98.45       93.09   96.08   100.0    100.0       98.69   95.89
+2025-08-06T22:37:10 | INFO | dataset.dataloader : MetaLoader has 1 dataloaders, 84 batches in total
+dataloader index=0 name=video, batch-size=32 length(#batches)=84 
+2025-08-06T22:37:11 | INFO | utils.basic_utils : Train Epoch: [1]  [ 0/84]  eta: 0:01:42  lr: 0.000800  temperature: 0.0464  video-loss_vtc: 0.7742  time: 1.2245  data: 1.1078  max mem: 1842 res mem: 2218
+2025-08-06T22:37:14 | INFO | utils.basic_utils : Train Epoch: [1]  [10/84]  eta: 0:00:25  lr: 0.000800  temperature: 0.0464  video-loss_vtc: 1.0475  time: 0.3510  data: 0.2053  max mem: 1842 res mem: 2218
+2025-08-06T22:37:17 | INFO | utils.basic_utils : Train Epoch: [1]  [20/84]  eta: 0:00:20  lr: 0.000798  temperature: 0.0486  video-loss_vtc: 0.7934  time: 0.2829  data: 0.1295  max mem: 1842 res mem: 2218
+2025-08-06T22:37:19 | INFO | utils.basic_utils : Train Epoch: [1]  [30/84]  eta: 0:00:16  lr: 0.000797  temperature: 0.0500  video-loss_vtc: 0.9424  time: 0.2938  data: 0.1149  max mem: 1842 res mem: 2218
+2025-08-06T22:37:22 | INFO | utils.basic_utils : Train Epoch: [1]  [40/84]  eta: 0:00:13  lr: 0.000794  temperature: 0.0493  video-loss_vtc: 0.8236  time: 0.2750  data: 0.0735  max mem: 1842 res mem: 2218
+2025-08-06T22:37:25 | INFO | utils.basic_utils : Train Epoch: [1]  [50/84]  eta: 0:00:10  lr: 0.000791  temperature: 0.0466  video-loss_vtc: 0.8615  time: 0.2947  data: 0.0433  max mem: 1842 res mem: 2218
+2025-08-06T22:37:28 | INFO | utils.basic_utils : Train Epoch: [1]  [60/84]  eta: 0:00:07  lr: 0.000787  temperature: 0.0481  video-loss_vtc: 0.8570  time: 0.2884  data: 0.0130  max mem: 1842 res mem: 2218
+2025-08-06T22:37:31 | INFO | utils.basic_utils : Train Epoch: [1]  [70/84]  eta: 0:00:04  lr: 0.000783  temperature: 0.0503  video-loss_vtc: 0.8203  time: 0.2781  data: 0.0068  max mem: 1842 res mem: 2218
+2025-08-06T22:37:33 | INFO | utils.basic_utils : Train Epoch: [1]  [80/84]  eta: 0:00:01  lr: 0.000778  temperature: 0.0503  video-loss_vtc: 1.0334  time: 0.2821  data: 0.0136  max mem: 1842 res mem: 2218
+2025-08-06T22:37:34 | INFO | utils.basic_utils : Train Epoch: [1]  [83/84]  eta: 0:00:00  lr: 0.000776  temperature: 0.0498  video-loss_vtc: 0.9539  time: 0.2660  data: 0.0108  max mem: 1842 res mem: 2218
+2025-08-06T22:37:34 | INFO | utils.basic_utils : Train Epoch: [1] Total time: 0:00:24 (0.2921 s / it)
+2025-08-06T22:37:34 | INFO | __main__ : Averaged train stats: lr: 0.0008  temperature: 0.0485  video-loss_vtc: 0.8361
+2025-08-06T22:37:34 | INFO | tasks_clip.retrieval_utils : Start evaluation for media_type=video
+2025-08-06T22:37:34 | INFO | tasks_clip.retrieval_utils : Computing dual encoder features...
+2025-08-06T22:37:34 | INFO | tasks_clip.retrieval_utils : Finished computing text features
+2025-08-06T22:37:34 | INFO | tasks_clip.retrieval_utils : Using 16 prompts
+2025-08-06T22:37:37 | INFO | utils.basic_utils : extracting image feats  [ 0/22]  eta: 0:00:57    time: 2.5983  data: 2.3866  max mem: 1842 res mem: 2796
+2025-08-06T22:37:48 | INFO | utils.basic_utils : extracting image feats  [21/22]  eta: 0:00:00    time: 0.5481  data: 0.3675  max mem: 1842 res mem: 2796
+2025-08-06T22:37:48 | INFO | utils.basic_utils : extracting image feats Total time: 0:00:13 (0.6291 s / it)
+2025-08-06T22:37:48 | INFO | tasks_clip.retrieval_utils : Finished feature extraction
+2025-08-06T22:37:48 | INFO | tasks_clip.retrieval_utils : Computing ITC scores [dot-product]
+2025-08-06T22:37:49 | INFO | tasks_clip.retrieval_utils : Computing ITC scores [dot-product], done!
+2025-08-06T22:37:49 | INFO | __main__ : Eval results: {'act_val/': {'txt_r1': 83.27, 'txt_r5': 96.0, 'txt_r10': 98.52, 'txt_r_mean': 92.6, 'img_r1': 96.08, 'img_r5': 100.0, 'img_r10': 100.0, 'img_r_mean': 98.69, 'r_mean': 95.65}, 'act_val_emb/': {'txt_r1': 82.83, 'txt_r5': 95.85, 'txt_r10': 98.52, 'txt_r_mean': 92.4, 'img_r1': 92.16, 'img_r5': 100.0, 'img_r10': 100.0, 'img_r_mean': 97.39, 'r_mean': 94.89}}
+2025-08-06T22:37:49 | INFO | __main__ : Epoch 1
+2025-08-06T22:37:49 | INFO | __main__ : 
+              txt_r1  txt_r5  txt_r10  txt_r_mean  img_r1  img_r5  img_r10  img_r_mean  r_mean
+act_val/       83.27   96.00    98.52        92.6   96.08   100.0    100.0       98.69   95.65
+act_val_emb/   82.83   95.85    98.52        92.4   92.16   100.0    100.0       97.39   94.89
+2025-08-06T22:37:49 | INFO | dataset.dataloader : MetaLoader has 1 dataloaders, 84 batches in total
+dataloader index=0 name=video, batch-size=32 length(#batches)=84 
+2025-08-06T22:37:50 | INFO | utils.basic_utils : Train Epoch: [2]  [ 0/84]  eta: 0:01:44  lr: 0.000775  temperature: 0.0498  video-loss_vtc: 0.7002  time: 1.2403  data: 1.0551  max mem: 1842 res mem: 2796
+2025-08-06T22:37:53 | INFO | utils.basic_utils : Train Epoch: [2]  [10/84]  eta: 0:00:25  lr: 0.000769  temperature: 0.0471  video-loss_vtc: 1.0187  time: 0.3418  data: 0.1923  max mem: 1842 res mem: 2796
+2025-08-06T22:37:56 | INFO | utils.basic_utils : Train Epoch: [2]  [20/84]  eta: 0:00:20  lr: 0.000763  temperature: 0.0459  video-loss_vtc: 0.7426  time: 0.2744  data: 0.1369  max mem: 1842 res mem: 2796
