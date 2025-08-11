@@ -46,7 +46,7 @@ Thumbs.db
 .vim-arsync
 scratch.norg
 sync_to_red.sh
-# test_video/
+test_video/
 anno/
 wandb/
 logs/
